@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "killSwitch": true,
+  "rolloutPercent": 100,
+  "banner": {
+    "enabled": false,
+    "unitId": "R-M-20596408-1",
+    "sizeMode": "inline",
+    "maxHeightDp": 60,
+    "minLaunchCount": 0,
+    "minSessionSec": 0,
+    "placement": "header",
+    "rolloutPercent": 100
+  },
+  "inline": {
+    "enabled": true,
+    "unitId": "R-M-20596408-2",
+    "firstBlock": 8,
+    "everyBlocks": 10,
+    "maxPerSession": 3,
+    "maxHeightDp": 60,
+    "minLaunchCount": 1,
+    "minSessionSec": 0,
+    "rolloutPercent": 100
+  },
+  "interstitial": {
+    "enabled": true,
+    "unitId": "R-M-20596408-5",
+    "minFinishedEpisodes": 2,
+    "minGapSec": 1800,
+    "maxPerSession": 3,
+    "maxPerDay": 10,
+    "minLaunchCount": 2,
+    "triggerMode": "either",
+    "minWatchSec": 600,
+    "minSessionSec": 0,
+    "rolloutPercent": 100
+  },
+  "rewarded": {
+    "enabled": true,
+    "unitId": "R-M-20596408-7",
+    "bannerFreeMinutes": 30,
+    "minLaunchCount": 1,
+    "maxPerDay": 10,
+    "cooldownSec": 0,
+    "rolloutPercent": 100
+  },
+  "appOpen": {
+    "enabled": true,
+    "unitId": "R-M-20596408-8",
+    "minBackgroundSec": 120,
+    "minGapSec": 7200,
+    "maxPerDay": 2,
+    "maxPerSession": 2,
+    "minLaunchCount": 2,
+    "portraitOnly": true,
+    "rolloutPercent": 100
+  },
+  "fullscreen": {
+    "minGapSec": 420,
+    "maxPerSession": 4,
+    "maxPerDay": 10
+  },
+  "downloadGate": {
+    "enabled": true,
+    "unitId": "",
+    "freeBatchesPerDay": 1,
+    "minEpisodesPerBatch": 3,
+    "unlockMinutes": 30,
+    "maxUnlocksPerDay": 2,
+    "minLaunchCount": 3,
+    "failOpenOnNoFill": true,
+    "rolloutPercent": 100
+  },
+  "detailsBanner": {
+    "enabled": true,
+    "unitId": "R-M-20596408-3",
+    "sizeMode": "inline",
+    "maxHeightDp": 60,
+    "minLaunchCount": 4,
+    "minSessionSec": 0,
+    "placement": "info",
+    "rolloutPercent": 100
+  },
+  "catalogInterstitial": {
+    "enabled": true,
+    "unitId": "",
+    "minTabOpens": 2,
+    "minGapSec": 300,
+    "maxPerSession": 1,
+    "maxPerDay": 3,
+    "minLaunchCount": 2,
+    "minSessionSec": 30,
+    "rolloutPercent": 100
+  },
+  "listsInterstitial": {
+    "enabled": true,
+    "unitId": "R-M-20596408-6",
+    "minTabOpens": 10,
+    "minGapSec": 300,
+    "maxPerSession": 1,
+    "maxPerDay": 3,
+    "minLaunchCount": 2,
+    "minSessionSec": 30,
+    "rolloutPercent": 100
+  },
+  "readerInline": {
+    "enabled": true,
+    "unitId": "R-M-20596408-4",
+    "maxHeightDp": 250,
+    "firstChapter": 2,
+    "everyChapters": 2,
+    "maxPerSession": 10,
+    "minLaunchCount": 2,
+    "minSessionSec": 30,
+    "rolloutPercent": 100
+  }
+}
